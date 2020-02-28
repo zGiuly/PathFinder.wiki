@@ -10,4 +10,4 @@
   > This placeholder is equivalent to the tag
 
 * Placeholder: %n
-  > This placeholder is equivalent to the spac
+  > This placeholder is equivalent to the space
