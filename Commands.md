@@ -23,3 +23,4 @@
 * /tphere (name) | Allows you to teleport a player to your location
 * /tpall | Allows you to teleport all players to your location
 * /kittycannon | Allows you to launch a cute explosive cat!
+* /freeze | Allows you to freeze a player
