@@ -11,3 +11,6 @@
 
 * Placeholder: %n
   > This placeholder is equivalent to the space
+
+* Placeholder: %c
+  > This placeholder is equivalent to the CHECKER player
