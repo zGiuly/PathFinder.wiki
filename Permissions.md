@@ -52,6 +52,10 @@
   > permission: pathfinder.randomtp
 * nick:
   > permission: pathfinder.nick
+* balance:
+  > permission: pathfinder.balance
+* economy:
+  > permission: pathfinder.economy
 
 # Other permissions
 
