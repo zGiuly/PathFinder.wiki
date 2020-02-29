@@ -24,3 +24,5 @@
 * /tpall | Allows you to teleport all players to your location
 * /kittycannon | Allows you to launch a cute explosive cat!
 * /freeze | Allows you to freeze a player
+* /balance **[OPTIONAL]** (name) | Allows you to see balance
+* /economy (name) [add, set, remove] (value) | Allows you to modify any balances
